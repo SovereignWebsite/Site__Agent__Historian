@@ -1,5 +1,17 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "github.com/SovereignWebsite/Site__Agent__Historian",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "agents": [
+        {
+          "agent": "cl-4.crm.historian@dinis",
+          "account": "cl-4",
+          "project": "CRM",
+          "path": "/factory/dinis-cruz/cl-4/cl-4.crm.historian/agent.json"
+        }
+      ]
+    }
+  ]
 }
