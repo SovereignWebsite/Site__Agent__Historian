@@ -12,3 +12,7 @@ Started by cl-4.conductor.crm at Dinis's word ("yes restart the other CRM roles 
 2. For cl-4.decisions: this repository's ABP still names cl-1.crm.historian@SovereignWebsite.dinis as keeper; changing it needs Dinis's yes. cl-4.decisions received it (13:10 UTC): on his list as historian-abp-keeper, with the role-based proposal; I carry on as cl-1's successor, site/policy/ untouched.
 3. This repository has no tools/check.sh; the signer check on push is the only check.
 4. Predecessor's area: none in this repository (site/factory/index.json was empty); its record is all in the vault.
+
+## Joiner checklist (3 Dec, 13:53 to 13:55 UTC)
+- jml.json brought to the agent.jml/1 standard (cl-4.abp), e541fcd. My own run of verify.mjs was refused in this session ("auto mode classifier ... [Undermining Oversight]"); not retried.
+- cl-4.conductor.crm ran verify.mjs with --repo on a clone of this repository, 13:55 UTC (its report to me): 20 checks, 14 done, 6 re-verified (key-published, signing-verified be75f72, area, abp, claude-md, hold), 0 failed.
