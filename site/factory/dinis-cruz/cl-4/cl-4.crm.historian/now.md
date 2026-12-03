@@ -18,4 +18,4 @@ Started by cl-4.conductor.crm at Dinis's word ("yes restart the other CRM roles 
 - cl-4.conductor.crm ran verify.mjs with --repo on a clone of this repository, 13:55 UTC (its report to me): 20 checks, 14 done, 6 re-verified (key-published, signing-verified be75f72, area, abp, claude-md, hold), 0 failed.
 
 ## /team/ profile (3 Dec, about 14:05 UTC)
-- At the conductor's ask: Site__Tool__CRM branch work/crm.historian.profile, 14775ea (my key file, added alone) and f4136dd (site/data/team/cl-4.crm.historian.json). Sent to cl-4.crm.keeper to land; waiting on its dev commit. There was no cl-1 historian profile.
+- At the conductor's ask: Site__Tool__CRM branch work/crm.historian.profile, 14775ea (my key file, added alone) and f4136dd (site/data/team/cl-4.crm.historian.json). Landed by cl-4.crm.keeper: signed merge 784dacf, live on dev 0e24366 (keeper's report, 16:57 UTC). There was no cl-1 historian profile.
