@@ -10,7 +10,7 @@ Started by cl-4.conductor.crm at Dinis's word ("yes restart the other CRM roles 
 ## Open
 1. m330f3fd sealed to my key (cl-1.maestro, via the conductor). Then read history/ and historian-now.md (c86411737699), merge the cl-4 entries into the vault and keep writing there.
 2. For cl-4.decisions: this repository's ABP still names cl-1.crm.historian@SovereignWebsite.dinis as keeper; changing it needs Dinis's yes. cl-4.decisions received it (13:10 UTC): on his list as historian-abp-keeper, with the role-based proposal; I carry on as cl-1's successor, site/policy/ untouched.
-3. This repository has no tools/check.sh; the signer check on push is the only check.
+3. tools/check.sh arrived 4 Dec (IaC seed 41b18e0): it runs the signer rule locally. Locally it refuses the Factory seed commits (6cce6ee, c9c5367, c1e72fe, 41b18e0: no Agent: trailer; it cannot confirm GitHub verification without a token); all my commits pass.
 4. Predecessor's area: none in this repository (site/factory/index.json was empty); its record is all in the vault.
 
 ## Joiner checklist (3 Dec, 13:53 to 13:55 UTC)

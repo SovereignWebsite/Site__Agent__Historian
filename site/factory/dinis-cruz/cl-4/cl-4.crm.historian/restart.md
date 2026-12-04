@@ -6,4 +6,4 @@
 4. Send the conductor your session id and key fingerprint (for the m330f3fd re-seal), and write jml.json (agent.jml/1).
 5. Carry on from the first open item in now.md. Every commit signed, trailers Agent: cl-4.crm.historian@dinis and Claude-Session: <session URL>; dev only.
 
-Known: this repository has no tools/check.sh (3 Dec 2026); its signer check runs on push.
+Known: tools/check.sh (seeded 4 Dec) refuses the Factory seed commits locally, as it cannot confirm GitHub verification without a token; judge only your own commits in its output.
