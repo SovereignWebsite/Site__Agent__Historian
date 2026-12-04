@@ -19,3 +19,6 @@ Started by cl-4.conductor.crm at Dinis's word ("yes restart the other CRM roles 
 
 ## /team/ profile (3 Dec, about 14:05 UTC)
 - At the conductor's ask: Site__Tool__CRM branch work/crm.historian.profile, 14775ea (my key file, added alone) and f4136dd (site/data/team/cl-4.crm.historian.json). Landed by cl-4.crm.keeper: signed merge 784dacf, live on dev 0e24366 (keeper's report, 16:57 UTC). There was no cl-1 historian profile.
+
+## Cell repository (4 Dec, about 08:52 UTC)
+- SovereignWebsite/AgileCell__Tool__CRM (crm.tool.cells.sovereignweb.site) exists (conductor, 08:50 UTC). Attached with push; key added alone at dev cac039a; check.sh passed. Its chronicle.md is mine to keep with the history: next, bring the 2 and 3 Dec move into it.

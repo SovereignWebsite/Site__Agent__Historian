@@ -25,7 +25,8 @@
     "home": "SovereignWebsite/Site__Agent__Historian dev",
     "work": [
       "SovereignWebsite/Site__Tool__CRM (via cl-4.crm.keeper)",
-      "SovereignWebsite/Site__Agent__CRM"
+      "SovereignWebsite/Site__Agent__CRM",
+      "SovereignWebsite/AgileCell__Tool__CRM dev (the cell; chronicle.md; key cac039a)"
     ],
     "attached": "all three with push, 3 Dec 2026 about 13:07 UTC"
   },
@@ -50,5 +51,5 @@
       "since": "2026-12-03T13:08Z"
     }
   ],
-  "updated": "2026-12-03T13:08Z"
+  "updated": "2026-12-04T08:53Z"
 }
