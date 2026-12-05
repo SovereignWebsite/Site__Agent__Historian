@@ -14,7 +14,7 @@
   },
   "replaces": "cl-1.crm.historian@SovereignWebsite.dinis (record in m330f3fd history/)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
-  "reports_to": "cl-4.conductor.crm; decisions via cl-4.decisions (session_015gaHdb1PRR4MBMhz15KM9Q)",
+  "reports_to": "cl-4.crm.conductor@dinis (was cl-4.conductor.crm; same session); decisions via cl-4.decisions (session_015gaHdb1PRR4MBMhz15KM9Q)",
   "key": {
     "where": "site/keys/cl-4.crm.historian.json (a6f054b)",
     "fingerprint": "sha256:f3f5c5d994d09d45",
@@ -51,5 +51,6 @@
       "since": "2026-12-03T13:08Z"
     }
   ],
-  "updated": "2026-12-04T08:53Z"
+  "updated": "2026-12-05T15:27Z",
+  "title_form": "<health> <activity> \ud83d\udcdc cl-4.crm.historian@dinis (gen n)"
 }

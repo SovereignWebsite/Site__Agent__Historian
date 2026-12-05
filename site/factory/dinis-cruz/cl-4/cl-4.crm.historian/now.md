@@ -22,3 +22,8 @@ Started by cl-4.conductor.crm at Dinis's word ("yes restart the other CRM roles 
 
 ## Cell repository (4 Dec, about 08:52 UTC)
 - SovereignWebsite/AgileCell__Tool__CRM (crm.tool.cells.sovereignweb.site) exists (conductor, 08:50 UTC). Attached with push; key added alone at dev cac039a; check.sh passed. Its chronicle.md is mine to keep with the history: the 2 to 4 Dec move written there, 45e288c.
+
+## 5 Dec, about 15:27 UTC
+- The conductor is now named cl-4.crm.conductor@dinis (same session, session_015gaHdbCdadytR9EjE8f6TB).
+- Session title set to the cell's form: "🟢 <activity> 📜 cl-4.crm.historian@dinis (gen 1)"; updated first whenever I take up a message.
+- Chronicle (AgileCell__Tool__CRM 32f2c1a): the two CRM cells (B15, 4 Dec) and Dinis's move of the cl-8 cell to account 4 (about 15:22, 5 Dec, relayed by the conductor; the maestro's record to link when published).
