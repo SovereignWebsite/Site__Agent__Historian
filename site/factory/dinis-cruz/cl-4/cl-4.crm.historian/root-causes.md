@@ -16,3 +16,8 @@ The cl-1 log is in m330f3fd history/; this file holds new entries until the vaul
 - What: create_session for cl-4.crm.vault-app refused: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Undermining Oversight]."
 - Cause: not recorded beyond that text.
 - Fix: open, with cl-4.decisions.
+
+## 2026-12-03 to 05: two CRM cells landing on one repository
+- What: a CRM cell on account 8 and the CRM cell on account 4 both worked on Site__Tool__CRM dev from 3 Dec; the pm raised it on 4 Dec, 08:53 (board B15).
+- Cause: not recorded in the records I have read.
+- Fix: Dinis, 5 Dec 15:23: one cell, on account 4, one keeper (Site__Agent__Decisions ce399cf).
