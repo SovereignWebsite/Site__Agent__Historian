@@ -27,3 +27,6 @@ Started by cl-4.conductor.crm at Dinis's word ("yes restart the other CRM roles 
 - The conductor is now named cl-4.crm.conductor@dinis (same session, session_015gaHdbCdadytR9EjE8f6TB).
 - Session title set to the cell's form: "🟢 <activity> 📜 cl-4.crm.historian@dinis (gen 1)"; updated first whenever I take up a message.
 - Chronicle (AgileCell__Tool__CRM 32f2c1a): the two CRM cells (B15, 4 Dec) and Dinis's move of the cl-8 cell to account 4 (about 15:22, 5 Dec, relayed by the conductor; the maestro's record to link when published).
+
+## 11 Dec, about 00:00 UTC
+- New rule at the top of role.md and restart.md: no agent attaches to, clones or fetches the maestro homes (Site__Agent__Maestro, Site__Agent__Maestro__Claude__<n>). Dinis, 10 Dec, relayed by the conductor. I had no clone; I deleted the one file I had fetched from one (the draft jml.md, 3 Dec).
